@@ -1,0 +1,21 @@
+map,algorithm,found,nodes_explored,path_length,path_cost,avg_time_ms
+1. Swamp Shortcut,BFS,True,234,21,103.0,1.086
+1. Swamp Shortcut,DFS,True,22,21,103.0,0.0909
+1. Swamp Shortcut,GBFS,True,22,21,103.0,0.1449
+1. Swamp Shortcut,A* (Manhattan),True,134,35,35.0,1.1495
+1. Swamp Shortcut,A* (Euclidean),True,236,35,35.0,1.5366
+2. Concave Trap,BFS,True,279,31,40.0,0.8049
+2. Concave Trap,DFS,True,173,37,46.0,0.7468
+2. Concave Trap,GBFS,True,116,31,40.0,0.6104
+2. Concave Trap,A* (Manhattan),True,186,35,35.0,1.1265
+2. Concave Trap,A* (Euclidean),True,253,35,35.0,1.5061
+3. Zig-Zag Fortress,BFS,True,350,32,51.0,1.2507
+3. Zig-Zag Fortress,DFS,True,57,34,53.0,0.2421
+3. Zig-Zag Fortress,GBFS,True,33,32,51.0,0.231
+3. Zig-Zag Fortress,A* (Manhattan),True,189,32,42.0,1.4768
+3. Zig-Zag Fortress,A* (Euclidean),True,263,32,42.0,1.7391
+5. Random Maze,BFS,True,272,34,72.0,1.0304
+5. Random Maze,DFS,True,48,42,96.0,0.2086
+5. Random Maze,GBFS,True,44,38,83.0,0.2632
+5. Random Maze,A* (Manhattan),True,46,34,34.0,0.3916
+5. Random Maze,A* (Euclidean),True,104,34,34.0,0.6662
